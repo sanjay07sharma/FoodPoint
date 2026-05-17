@@ -1,4 +1,6 @@
-# ReactJs
+# Food Point
+
+Just notes :)
 
 # Parcel
 
